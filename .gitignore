@@ -1,0 +1,21 @@
+# .gitignore for RepoPilot
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.repopilot_demo.db*
+*.sqlite
+*.sqlite3
+frontend/node_modules/
+frontend/dist/
+backend/dist/
+backend/build/
+backend/repopilot/_static/
+.DS_Store
+.env
+.env.*
+!.env.example

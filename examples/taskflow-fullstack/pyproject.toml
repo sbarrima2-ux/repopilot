@@ -1,0 +1,7 @@
+[project]
+name = "taskflow-backend"
+version = "0.2.0"
+dependencies = ["fastapi>=0.115.0", "pydantic>=2.8.0"]
+
+[project.scripts]
+taskflow = "api.main:run"

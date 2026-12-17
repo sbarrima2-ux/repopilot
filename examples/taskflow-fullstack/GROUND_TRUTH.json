@@ -1,0 +1,42 @@
+{
+  "name": "taskflow-fullstack",
+  "expected_entry_points": [
+    "api/main.py",
+    "web/src/main.tsx"
+  ],
+  "expected_internal_edges": [
+    ["api/main.py", "core/config.py"],
+    ["api/main.py", "services/billing.py"],
+    ["api/main.py", "services/task_service.py"],
+    ["services/task_service.py", "core/config.py"],
+    ["services/task_service.py", "models/task.py"],
+    ["services/task_service.py", "utils/validators.py"],
+    ["services/billing.py", "core/config.py"],
+    ["services/billing.py", "models/task.py"],
+    ["utils/validators.py", "models/task.py"],
+    ["tests/test_task_service.py", "core/config.py"],
+    ["tests/test_task_service.py", "services/task_service.py"],
+    ["web/src/main.tsx", "web/src/App.tsx"],
+    ["web/src/App.tsx", "web/src/api/client.ts"],
+    ["web/src/App.tsx", "web/src/components/TaskBoard.tsx"],
+    ["web/src/App.tsx", "web/src/types/task.ts"],
+    ["web/src/api/client.ts", "web/src/types/task.ts"],
+    ["web/src/components/TaskBoard.tsx", "web/src/types/task.ts"],
+    ["web/src/plugins/loader.ts", "web/src/components/TaskBoard.tsx"]
+  ],
+  "expected_untested_modules": [
+    "services/billing.py"
+  ],
+  "expected_high_complexity_functions": [
+    "calculate_workspace_invoice"
+  ],
+  "expected_todo_files": [
+    "services/billing.py",
+    "web/src/plugins/loader.ts"
+  ],
+  "expected_frameworks": [
+    "FastAPI",
+    "React",
+    "Vite"
+  ]
+}
